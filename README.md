@@ -6,6 +6,8 @@ This repo contains scripts used to run the global
 ## Model information
 Carbonanigans v1, paper in prep. Biogeochemistry primarily from the MITgcm BGC (https://globalchange.mit.edu/sites/default/files/MITJPSPGC_Rpt122.pdf) lineage with MARBL inorganic cycling (https://doi.org/10.1029/2021MS002647) implemented in OceanBioME. Physics is Oceananigans with ClimaSeaIce, JRA55 atmosphere (transition to ERA5 post 2018), NumericalEarth coupling, paper in prep. 
 
+<img width="5432" height="3090" alt="image" src="https://github.com/user-attachments/assets/20b265dd-184f-4b1a-8cf5-0325a9e6d9f3" />
+
 ## Model dimensions
 Horizontally we use the eORCA1 grid which is nominally a 1 degree tri-polar grid with refinements to 1/3 degrees at the equator.
 Vertically we use 100 z* levels with 1.5m vertical spacing at the surface stretching by 7.49% for each level.
