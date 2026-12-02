@@ -1,4 +1,4 @@
-# OceanBioME: Fast and Flexible Ocean Biogeochemical Modelling for mCDR Verification 
+# Carbonanigans: Fast and Flexible Ocean Biogeochemical Modelling for mCDR Verification 
 This repo contains details about the OceanBioME and Carbonanigans as presented at AGU26. Details are below for the global historical biogeochemical run and OAE experiments, and the regional OAE experiments.
 A paper describing the spin-up and validation is in prep.
 
@@ -22,9 +22,9 @@ Physics: the model was first spun up with only the physics for 6xJRA55-do cycles
 These runs were initialised from WOA23 temperature and salinity and from rest. Sea ice was initialised from ECCO reanalysis.
 Biogeochemistry: following physics spin up biogeochemistry was added and the 1958 through 1969 period was looped a further 14 times with pre industrial atmospheric carbon dioxide concentrations (284.32ppm) with the physics reset at the start of each cycle.
 The pre-industrial spin-up was initialised from WOA23 for phosphate and oxygen, GLODAPv2 for alkalinity and DIC (pre industrial), [iron climatology](https://doi.org/10.3389/fmars.2022.837183), ligands at 3 mol L/mol Fe, and DOP from CESM2. 
-The model was then run forward using the GCB atmospheric CO2 (1804 to 1997) with the same physics loop until June 1958 after which JRA55-do was used.
+The model was then run forward using the GCB atmospheric CO₂ (1804 to 1997) with the same physics loop until June 1958 after which JRA55-do was used.
 At the end of the JRA55-do period we transition to ERA5 with corrections to humidity, short wave and long wave radiation, and air temperature to match JRA55-do for the overlapping 2000 through 2019 period.
-Freshwater (rivers and iceberg calving) are supplied by JRA55-do throughout (looping the first and last year for the extra years).
+Freshwater (rivers and iceberg calving) are supplied by JRA55-do throughout (looping the last year for the ERA5 period).
 
 ## Biogeochemical forcing
 Rivers carry PO4, DIC, Alk, and iron.
