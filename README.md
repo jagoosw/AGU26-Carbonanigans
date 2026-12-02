@@ -1,6 +1,7 @@
 # Carbonanigans: Fast and Flexible Ocean Biogeochemical Modelling for mCDR Verification 
 This repo contains details about the OceanBioME and Carbonanigans as presented at AGU26. Details are below for the global historical biogeochemical run and OAE experiments, and the regional OAE experiments.
 A paper describing the spin-up and validation is in prep.
+The current Carbonanigans global ocean configurations can be found [here](https://github.com/jagoosw/NumericalOcean) (work in progress so liable to changes).
 
 ## Model information
 Carbonanigans is a global ocean-sea ice biogeochemical model based on [Oceananigans](https://github.com/CliMA/Oceananigans.jl) + [ClimaSeaIce](https://github.com/CliMA/ClimaSeaIce.jl) + [OceanBioME](https://github.com/OceanBioME/OceanBioME.jl) + [NumericalEarth](https://github.com/NumericalEarth/NumericalEarth.jl).
@@ -52,5 +53,13 @@ Fluxes (momentum, heat, freshwater) are parameterised with the [Large and Yeager
 **Atmospheric CO₂**
 - Follows the GCB, which uses:
   - Ice core fits before 1958 ([Joos and Spahni, 2008](https://doi.org/10.1073/pnas.0707386105))
-  - Mauna Loa ([Keeling, 1976](https://doi.org/10.3402/tellusa.v28i6.11322)) from 1958 to 1979 (corrected up by 0.667 ppm)
+  - Mauna Loa ([Keeling, 1976](https://doi.org/10.3402/tellusa.v28i6.11322)) from 1958 to 1979 (corrected by +0.667 ppm)
   - NOAA global mean ([Lan et al., 2025](https://doi.org/10.15138/9N0H-ZH07)) from 1979 onwards
+
+## Regional model
+
+**California Current at 1/48° (≈ 2 km)** 
+- Domain: 30–48°N, 134–115.5°W on a regular lat-lon grid (Δy = 2.3 km, Δx = 1.5–2.0 km), with 42 vertical levels (exponentially stretched to 5500 m) and ETOPO bathymetry.
+- Open west, south and north boundaries with GLORYS daily T, S, velocity and sea-surface height (oblique radiation, Flather conditions, and a sponge layer); BGC boundaries fixed at the initial state.
+- Forced with JRA55-do atmosphere, radiation and rivers (Columbia spread over a 0.25° footprint), with weak surface salinity restoring to WOA; CATKE vertical mixing; 4-minute time step on a single H100.
+- Same MITgcm-DIC biogeochemistry as the global model, run for a 2010 spin-up and then 2011 with six 1 Tmol alkalinity releases at coastal sites (Columbia River, Cape Blanco, Cape Mendocino, Monterey Bay, Point Conception, San Diego), each tracked in its own carbonate system against a reference.
