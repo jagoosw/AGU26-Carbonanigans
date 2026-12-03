@@ -2,6 +2,13 @@
 This repo contains details about the OceanBioME and Carbonanigans as presented at AGU26. Details are below for the global historical biogeochemical run and OAE experiments, and the regional OAE experiments.
 A paper describing the spin-up and validation is in prep.
 The current Carbonanigans global ocean configurations can be found [here](https://github.com/jagoosw/NumericalOcean) (work in progress so liable to changes).
+But first movies...
+
+## Historical carbon uptake
+Coming soon ...
+
+## OAE release
+<img width="3840" height="1492" alt="image" src="https://github.com/user-attachments/assets/aff27bca-3234-4aed-b279-f93e3cccefb3" />
 
 ## Model information
 Carbonanigans is a global ocean-sea ice biogeochemical model based on [Oceananigans](https://github.com/CliMA/Oceananigans.jl) + [ClimaSeaIce](https://github.com/CliMA/ClimaSeaIce.jl) + [OceanBioME](https://github.com/OceanBioME/OceanBioME.jl) + [NumericalEarth](https://github.com/NumericalEarth/NumericalEarth.jl).
