@@ -8,7 +8,7 @@ But first movies...
 Coming soon ...
 
 ## OAE release
-<img width="3840" height="1492" alt="image" src="https://github.com/user-attachments/assets/aff27bca-3234-4aed-b279-f93e3cccefb3" />
+https://github.com/user-attachments/assets/1d80d2ce-f586-4538-9856-e163382bfb2c
 
 ## Model information
 Carbonanigans is a global ocean-sea ice biogeochemical model based on [Oceananigans](https://github.com/CliMA/Oceananigans.jl) + [ClimaSeaIce](https://github.com/CliMA/ClimaSeaIce.jl) + [OceanBioME](https://github.com/OceanBioME/OceanBioME.jl) + [NumericalEarth](https://github.com/NumericalEarth/NumericalEarth.jl).
