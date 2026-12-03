@@ -4,11 +4,21 @@ A paper describing the spin-up and validation is in prep.
 The current Carbonanigans global ocean configurations can be found [here](https://github.com/jagoosw/NumericalOcean) (work in progress so liable to changes).
 But first movies...
 
+**Content**
+- Movies: historical carbon uptake, global and regional OAE releases
+- Model description
+- Model spin up and initialisation
+- Model BGC forcing
+- Regional model setup
+
 ## Historical carbon uptake
 Coming soon ...
 
 ## OAE release
+### Global
 https://github.com/user-attachments/assets/1d80d2ce-f586-4538-9856-e163382bfb2c
+### Regional
+https://github.com/user-attachments/assets/654cd7db-b335-485b-add5-fd6e3f867124
 
 ## Model information
 Carbonanigans is a global ocean-sea ice biogeochemical model based on [Oceananigans](https://github.com/CliMA/Oceananigans.jl) + [ClimaSeaIce](https://github.com/CliMA/ClimaSeaIce.jl) + [OceanBioME](https://github.com/OceanBioME/OceanBioME.jl) + [NumericalEarth](https://github.com/NumericalEarth/NumericalEarth.jl).
