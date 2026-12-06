@@ -12,7 +12,7 @@ But first movies...
 - Regional model setup
 
 ## Historical carbon uptake
-Coming soon ...
+[![Video Title](https://img.youtube.com/vi/uEftoHrGtC8/maxresdefault.jpg)](https://www.youtube.com/watch?v=uEftoHrGtC8)
 
 ## OAE release
 ### Global
