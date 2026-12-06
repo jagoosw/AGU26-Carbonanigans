@@ -10,6 +10,7 @@ But first movies...
 - Model spin up and initialisation
 - Model BGC forcing
 - Regional model setup
+- Code availability
 
 ## Historical carbon uptake
 [![Video Title](https://img.youtube.com/vi/uEftoHrGtC8/maxresdefault.jpg)](https://www.youtube.com/watch?v=uEftoHrGtC8)
@@ -93,3 +94,8 @@ Fluxes (momentum, heat, freshwater) are parameterised with the [Large and Yeager
 - Open west, south and north boundaries with GLORYS daily T, S, velocity and sea-surface height (oblique radiation, Flather conditions, and a sponge layer); BGC boundaries fixed at the initial state.
 - Forced with JRA55-do atmosphere, radiation and rivers (Columbia spread over a 0.25° footprint), with weak surface salinity restoring to WOA; CATKE vertical mixing; 4-minute time step on a single H100.
 - Same MITgcm-DIC biogeochemistry as the global model, run for a 2010 spin-up and then 2011 with six 1 Tmol alkalinity releases at coastal sites (Columbia River, Cape Blanco, Cape Mendocino, Monterey Bay, Point Conception, San Diego), each tracked in its own carbonate system against a reference.
+
+# Code availability
+We are preparing a paper describing this model which will accompany a stable release and restart checkpoints. Please get in touch if you want to run the model right now and we will expedite a release. My email is jago.strong-wright@yale.edu.  
+
+The model is built with [Oceananigans](https://github.com/CliMA/Oceananigans.jl), [ClimaSeaIce](https://github.com/CliMA/ClimaSeaIce.jl), [NumericalEarth](https://github.com/NumericalEarth/NumericalEarth.jl), and [OceanBioME](https://github.com/OceanBioME/OceanBioME.jl). A stable 1 degree OMIP setup is available in [ClimaOcean](https://github.com/CliMA/ClimaOcean.jl).
