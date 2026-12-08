@@ -1,5 +1,5 @@
-# [Carbonanigans: Fast and Flexible Ocean Biogeochemical Modelling for mCDR Verification](https://agu26.ipostersessions.com/default.aspx?s=8D-C9-E3-39-65-3A-BC-38-6B-5A-A6-91-3C-DD-9C-ED&guestview=true)
-This repo contains details about the OceanBioME and Carbonanigans as presented at AGU26. Details are below for the global historical biogeochemical run and OAE experiments, and the regional OAE experiments.
+# Carbonanigans: Fast and Flexible Ocean Biogeochemical Modelling for mCDR Verification
+This repo contains details about the OceanBioME and Carbonanigans as [presented at AGU26](https://agu26.ipostersessions.com/default.aspx?s=8D-C9-E3-39-65-3A-BC-38-6B-5A-A6-91-3C-DD-9C-ED&guestview=true). Details are below for the global historical biogeochemical run and OAE experiments, and the regional OAE experiments.
 A paper describing the spin-up and validation is in prep.
 The current Carbonanigans global ocean configurations can be found [here](https://github.com/jagoosw/Carbonanigans.jl) (work in progress so liable to changes). 
 Restart files available soon.
